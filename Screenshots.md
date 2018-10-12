@@ -4,7 +4,7 @@
 ![메인 페이지](./img/main.png)
 
 ### 광고
-![광고](./img/advertising.png)
+![광고](./img/test3.png)
 
 ### 광고(모바일)
 ![광고](./img/test2.png)
