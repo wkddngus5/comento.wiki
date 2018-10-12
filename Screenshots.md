@@ -1,4 +1,5 @@
 # Screenshots
 ## Root("/") page
 
-![광고](./img/ad)
+![광고](./img/main.png)
+![광고](./img/ad.png)
