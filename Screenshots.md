@@ -1,7 +1,7 @@
 # Screenshots
 ## Root("/") page
 
-![광고](./img/test)
+![광고](./img/test2.png)
 ![광고](./img/content.png)
 ![광고](./img/content_modal.png)
 ![광고](./img/filter.png)
