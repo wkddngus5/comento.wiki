@@ -7,7 +7,7 @@
 ![광고](./img/advertising.png)
 
 ### 광고(모바일)
-![광고](./img/mobile_advertising.png)
+![광고](./img/test2.png)
 
 ### 필터 모달
 ![필터 모달](./img/filter.png)
