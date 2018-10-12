@@ -15,6 +15,8 @@
 ### 정렬, 필터링 결과
 ![정렬, 필터링 결과](./img/sorted.png)
 
+***
+
 ## 2. Detail("/contents/{id}") page
 ### 디테일 화면
 ![디테일 화면](./img/content.png)
